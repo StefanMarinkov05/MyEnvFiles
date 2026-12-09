@@ -15,7 +15,6 @@ Storage of all my API keys
 1. Clone the repository.
 2. Open `.env`.
 3. Follow `AZIS_KAZHI_CHESTNO`.
-4. Reflect on why you wanted someone else's API keys.
 
 ## FAQ
 
