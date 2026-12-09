@@ -7,11 +7,11 @@ Thank you for helping to keep this repository free from Don't-commit-your-.env h
 - Better deadpan documentation.
 - Typo fixes.
 - Translations.
-- New decoy variables that are obviously fake and harmless.
+- New decoy variables.
 
 ## What we reject
 
-- Links to malware, phishing, trackers or anything unsafe to open.
+- Broken links to malware, phishing, trackers or anything unsafe to open.
 - Dependencies. The project has none and intends to stay that way.
 
 ## How to contribute
